@@ -96,7 +96,7 @@ i {
 }
 
 li{
-  height: 30px;
+  min-height: 30px;
 }
 
 strong {
@@ -143,4 +143,113 @@ name {
 
 span.highlight {
   background-color: #ffffd0;
+}
+
+.profile-details,
+.profile-portrait {
+  padding: 2.5%;
+  vertical-align: middle;
+}
+
+.profile-details { width: 73%; }
+.profile-portrait { width: 27%; }
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  margin-inline: auto;
+}
+
+.home-content { margin-inline: 2.5%; }
+.publications { padding: 0 16px; }
+
+#publications-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.publications .publication-note {
+  margin: 7px 0 0;
+  color: #555968;
+}
+
+.publication {
+  padding: 13px 0;
+  border-bottom: 1px solid #e6e7ec;
+  line-height: 1.5;
+}
+
+.publication:last-child { border-bottom: 0; }
+
+.publication h3 {
+  margin: 0 0 5px;
+  color: #0d30ca;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.publication p { margin: 0; }
+.publication .publication-venue { margin-top: 3px; }
+
+.publication .publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  margin-top: 6px;
+}
+
+.publication-links .unavailable { color: #777b87; }
+
+.publication-with-image {
+  display: grid;
+  grid-template-columns: minmax(0, 210px) minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+}
+
+.publication-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bibtex {
+  max-width: 760px;
+  margin: 32px auto;
+  padding-inline: 18px;
+}
+
+.bibtex h1 { font-size: 18px; }
+
+.bibtex pre {
+  padding: 16px;
+  background: white;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 560px) {
+  .profile tr {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+
+  .profile-details,
+  .profile-portrait {
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .profile-photo { max-width: 135px; }
+  .publications { padding-inline: 12px; }
+  .publication-with-image { grid-template-columns: minmax(0, 1fr); }
+  .publication-image { max-width: 210px; }
 }

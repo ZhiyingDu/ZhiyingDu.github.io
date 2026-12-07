@@ -1,6 +1,7 @@
 <!DOCTYPE HTML>
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
-
+<html lang="en">
+<head>
+  <meta charset="utf-8">
   <title>Zhiying Du</title>
   
   <meta name="author" content="Zhi-Ying Du">
@@ -22,9 +23,9 @@
 ;"><tbody>
     <tr style="padding:0px" >
       <td style="padding:0px">
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        <table class="profile" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr style="padding:0px">
-            <td style="padding:2.5%;width:53%;vertical-align:middle">
+            <td class="profile-details">
               <p style="text-align:center">
                 <i style="background: url('images/logo.png');-moz-background-size:100% 100%; background-size:100% 100%; width:22px; height: 22px; "></i> &nbsp&nbsp
                 <name>Zhiying Du (杜智颖)</name>
@@ -45,12 +46,13 @@
                 Zuxuan Wu</a>. Besides, I am an intern at Microsoft Research Asia, where I work under the supervision of <a href="https://www.microsoft.com/en-us/research/people/yalia/" target="_blank">Yaobo Liang</a> and <a href="https://jlyang.org/" target="_blank">Jiaolong Yang</a>. My research interest lies in Embodied AI.
               </p>
             </td>
-            <td style="padding:2.5%;width:14%;max-width:25%;">
-              <a href="images/me.png"><img style="width:100%;max-width:100%" alt="profile photo" src="images/me.png" class="hoverZoomLink"></a>
+            <td class="profile-portrait">
+              <a href="images/zhiying-du.jpg"><img class="profile-photo" alt="Zhiying Du" src="images/zhiying-du.jpg" width="800" height="1200"></a>
             </td>
           </tr>
 
-        <table style="width:95%;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        </tbody></table>
+        <div class="home-content">
           <heading style="padding:10px; padding-right: 10px;">
             <i style="background: url('images/icons/sun.png');-moz-background-size:100% 100%; background-size:100% 100%; width: 30px; height: 30px; position: relative; top: 10px; left: 5px; margin-right: 10px;"></i>
             Recent News
@@ -71,44 +73,77 @@
           </ul>
 
 
-          <heading style="padding:20px; padding-right: 10px; ">
-            <i style="background: url('images/icons/publication.png');-moz-background-size:100% 100%; background-size:100% 100%; width: 30px; height: 30px; position: relative; top: 10px; left: 5px; margin-right: 10px;"></i>
-            Publications
-          </heading> 
+          <section class="publications" aria-labelledby="publications-title">
+            <h2 id="publications-title">
+              <img src="images/icons/publication.png" alt="" width="30" height="30">
+              Selected Publications
+            </h2>
+            <p class="publication-note"><a href="https://scholar.google.com/citations?user=ZvRnonIAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener">Google Scholar</a> for full list of publications.</p>
 
-          <p></p>
-        
-          <!-- ======================BHFMEF================================= -->
-          <tr style="">
-            <td style="padding:20px;width:25%;vertical-align:middle; padding-bottom:8px; padding-top: 8px">
-              <div class="one">
-                <img src='images/BHFMEF/architecture.png' width="240">
-              </div>
-              </div>
-              </script>
-            </td>
-            <td style="padding-left:20px;width:75%;vertical-align:top;">
-                <papertitle>Little Strokes Fell Great Oaks: Boosting the Hierarchical Features for Multi-exposure Image Fusion</papertitle>
-              </a>
-              <p style="margin: -8px;"></p>
-              <br>
-              Pan Mu, <strong>Zhiying Du</strong>, Jin-Yuan Liu, Cong Bai 
-              <br>
-              <p style="margin: 4px;"></p>
-              ACM MM, 2023
-              <br>
-              <p style="margin: 8px;"></p>
-              <a href="https://arxiv.org/abs/2404.06033", target="_blank">PDF</a> &nbsp|&nbsp
-              <a href="https://github.com/ZhiyingDu/BHFMEF", target="_blank">Project</a> &nbsp|&nbsp 
-              <a href="https://github.com/ZhiyingDu/BHFMEF", target="_blank">Code</a> &nbsp|&nbsp 
-              <a href="bibs/BHFMEF.html", target="_blank">BibTex</a>
-              <p></p>
-              <p></p>
-            </td>
-          </tr>
-          <!-- ================================================================= -->
+            <article class="publication" id="target-vla">
+              <h3>TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation</h3>
+              <p><strong>Zhiying Du</strong>, Junke Wang, Yaobo Liang, Zhihao Sun, Jiaqi Leng, Haidong Cao, Chengtang Yao, Bei Liu, Ziyi Ye, Jiaolong Yang, Zuxuan Wu</p>
+              <p class="publication-venue">Manuscript, 2026</p>
+              <p class="publication-links">
+                <span class="unavailable">Project Page</span>
+                <span class="unavailable">PDF</span>
+                <span class="unavailable">Code</span>
+                <a href="bibs/TARGET-VLA.html" target="_blank" rel="noopener">BibTeX</a>
+              </p>
+            </article>
 
-        </tbody></table>
+            <article class="publication" id="fm-vla">
+              <h3>FM-VLA: Force-based Memory for Vision-Language-Action Models in Contact-Rich Manipulation</h3>
+              <p>Ruicheng Li, Qixiu Li, Ruichun Ma, Yu Deng, Lin Luo, <strong>Zhiying Du</strong>, Jianfeng Xiang, Huizhi Liang, Ruicheng Wang, Jiaolong Yang, Baining Guo</p>
+              <p class="publication-venue">CoRL, 2026</p>
+              <p class="publication-links">
+                <a href="https://qft-333.github.io/FM-VLA-Page/" target="_blank" rel="noopener">Project Page</a>
+                <a href="https://arxiv.org/pdf/2607.18231" target="_blank" rel="noopener">PDF</a>
+                <span class="unavailable">Code</span>
+                <a href="bibs/FM-VLA.html" target="_blank" rel="noopener">BibTeX</a>
+              </p>
+            </article>
+
+            <article class="publication" id="himoe-vla">
+              <h3>HiMoE-VLA: Hierarchical Mixture-of-Experts for Generalist Vision-Language-Action Policies</h3>
+              <p><strong>Zhiying Du</strong>, Bei Liu, Yaobo Liang, Yichao Shen, Haidong Cao, Xiangyu Zheng, Zhiyuan Feng, Zuxuan Wu, Jiaolong Yang, Yu-Gang Jiang</p>
+              <p class="publication-venue">arXiv, 2025</p>
+              <p class="publication-links">
+                <span class="unavailable">Project Page</span>
+                <a href="https://arxiv.org/pdf/2512.05693" target="_blank" rel="noopener">PDF</a>
+                <a href="https://github.com/ZhiyingDu/HiMoE-VLA" target="_blank" rel="noopener">Code</a>
+                <a href="bibs/HiMoE-VLA.html" target="_blank" rel="noopener">BibTeX</a>
+              </p>
+            </article>
+
+            <article class="publication" id="videovla">
+              <h3>VideoVLA: Video Generators Can Be Generalizable Robot Manipulators</h3>
+              <p>Yichao Shen, Fangyun Wei, <strong>Zhiying Du</strong>, Yaobo Liang, Yan Lu, Jiaolong Yang, Nanning Zheng, Baining Guo</p>
+              <p class="publication-venue">NeurIPS, 2025</p>
+              <p class="publication-links">
+                <a href="https://videovla-nips2025.github.io/" target="_blank" rel="noopener">Project Page</a>
+                <a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/89a3b655a8b68ae1c76b768152c9c19d-Paper-Conference.pdf" target="_blank" rel="noopener">PDF</a>
+                <a href="https://github.com/VideoVLA-Project/VideoVLA" target="_blank" rel="noopener">Code</a>
+                <a href="bibs/VideoVLA.html" target="_blank" rel="noopener">BibTeX</a>
+              </p>
+            </article>
+
+            <article class="publication publication-with-image" id="bhfmef">
+              <img class="publication-image" src="images/BHFMEF/architecture.png" alt="BHFMEF architecture">
+              <div>
+                <h3>Little Strokes Fell Great Oaks: Boosting the Hierarchical Features for Multi-exposure Image Fusion</h3>
+                <p>Pan Mu, <strong>Zhiying Du</strong>, Jinyuan Liu, Cong Bai</p>
+                <p class="publication-venue">ACM MM, 2023</p>
+                <p class="publication-links">
+                  <span class="unavailable">Project Page</span>
+                  <a href="https://arxiv.org/pdf/2404.06033" target="_blank" rel="noopener">PDF</a>
+                  <a href="https://github.com/ZhiyingDu/BHFMEF" target="_blank" rel="noopener">Code</a>
+                  <a href="bibs/BHFMEF.html" target="_blank" rel="noopener">BibTeX</a>
+                </p>
+              </div>
+            </article>
+          </section>
+        </div>
       
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <heading style="padding:20px; padding-bottom: 20px; position: relative;top: 0px; line-height: 30px;">
@@ -139,7 +174,7 @@
           </div>
     <p><center><font face="Arial">
           <br>
-              &copy; Zhi-Ying Du | Last updated: December. 2024
+              &copy; Zhi-Ying Du | Last updated: December 2026
           
   </div>
 </body>
