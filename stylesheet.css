@@ -180,6 +180,10 @@ span.highlight {
 }
 
 .publication {
+  display: grid;
+  grid-template-columns: minmax(0, 210px) minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
   padding: 13px 0;
   border-bottom: 1px solid #e6e7ec;
   line-height: 1.5;
@@ -205,13 +209,6 @@ span.highlight {
 }
 
 .publication-links .unavailable { color: #777b87; }
-
-.publication-with-image {
-  display: grid;
-  grid-template-columns: minmax(0, 210px) minmax(0, 1fr);
-  align-items: center;
-  gap: 18px;
-}
 
 .publication-image {
   display: block;
@@ -250,6 +247,6 @@ span.highlight {
 
   .profile-photo { max-width: 135px; }
   .publications { padding-inline: 12px; }
-  .publication-with-image { grid-template-columns: minmax(0, 1fr); }
+  .publication { grid-template-columns: minmax(0, 1fr); }
   .publication-image { max-width: 210px; }
 }
