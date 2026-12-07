@@ -182,7 +182,7 @@ span.highlight {
 .publication {
   display: grid;
   grid-template-columns: minmax(0, 210px) minmax(0, 1fr);
-  align-items: center;
+  align-items: start;
   gap: 18px;
   padding: 13px 0;
   border-bottom: 1px solid #e6e7ec;
@@ -213,7 +213,9 @@ span.highlight {
 .publication-image {
   display: block;
   width: 100%;
-  height: auto;
+  height: 120px;
+  object-fit: contain;
+  object-position: center;
 }
 
 .bibtex {
